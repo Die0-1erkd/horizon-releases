@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="screenshots/logo.png" alt="Horizon" width="96">
+  <img src="logo.png" alt="Horizon" width="96">
 </p>
 
 # Horizon
@@ -8,7 +8,7 @@
 
 [Download](../../releases/latest) · [Alle Versionen](../../releases)
 
-![Horizon Startseite: das ausgewählte Spiel in voller Grafik mit Spielen-Knopf und der Reihe der zuletzt gespielten Spiele](screenshots/home.png)
+![Horizon Startseite: das ausgewählte Spiel in voller Grafik mit Spielen-Knopf und der Reihe der zuletzt gespielten Spiele](home.png)
 
 ## Was ist Horizon?
 
@@ -20,11 +20,11 @@ Horizon ist mit Tauri und Rust gebaut: eine kleine native App, kein Electron-Pro
 
 | Bibliothek | Statistik |
 | :---: | :---: |
-| ![Bibliothek mit Store-Filtern, Suche, Sortierung und Ansicht](screenshots/bibliothek.png) | ![Statistik mit Spielzeit pro Spiel und System-Anzeige](screenshots/statistik.png) |
+| ![Bibliothek mit Store-Filtern, Suche, Sortierung und Ansicht](bibliothek.png) | ![Statistik mit Spielzeit pro Spiel und System-Anzeige](statistik.png) |
 
 | Einstellungen und Game Boost |
 | :---: |
-| ![Einstellungen: Game Boost mit drei Profilen](screenshots/einstellungen.png) |
+| ![Einstellungen: Game Boost mit drei Profilen](einstellungen.png) |
 
 ## Funktionen
 
